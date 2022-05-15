@@ -1,6 +1,6 @@
 # FIRST ASSIGNMENT 
 ## ENGNERING EXPLORATION 
-### Group no - D11 Grouo size - 3
+### Group no - D11 Group size - 3
 | sl.no | Name | Branch | Hobbies | Address | Photo|
 |-------|------|--------|---------|---------|------|
 |1.| Nabeela M Bepari | Electrical and electronics| Swimming,dancing,playing basketball| Asadkhan colony Veerbadra nagar belagavi | ![Screenshot_20220515_152241](https://user-images.githubusercontent.com/105410058/168487182-999b4c5b-8cbb-4bbe-9d19-2be302e33735.png)|
